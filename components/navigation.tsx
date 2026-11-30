@@ -20,7 +20,7 @@ export default function Navigation() {
         <div className="flex items-center justify-between gap-6 py-5">
           <Link href="/" className="flex items-center gap-3" aria-label="WillCool home">
             <Image src={`${basePath}/willcool-logo.svg`} alt="" width={48} height={67} priority className="h-14 w-auto md:h-16" />
-            <div><span className="block text-2xl font-bold tracking-tight md:text-3xl">WillCool</span><span className="block max-w-[190px] text-xs leading-relaxed text-slate-600 sm:max-w-none">Precision Customized Metal Cutting Fluids</span></div>
+            <div><span className="block text-2xl font-bold tracking-tight md:text-3xl">WillCool</span><span className="block max-w-[190px] text-xs leading-relaxed text-slate-600 sm:max-w-none">Precision Customized Metalworking Fluids</span></div>
           </Link>
           <div className="hidden items-center gap-8 lg:flex">
             {links.map(({ href, label }) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} className={`nav-link ${pathname === href ? "text-blue-700" : ""}`}>{label}</Link>)}

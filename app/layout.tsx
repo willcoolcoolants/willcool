@@ -13,7 +13,7 @@ const inter = Inter({
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? ""
 
 export const metadata: Metadata = {
-  title: "WillCool | Metal Cutting Fluids & Lubricants",
+  title: "WillCool | Metalworking Fluids & Lubricants",
   icons: {
     icon: [{ url: `${basePath}/favicon.png`, sizes: "96x96", type: "image/png" }],
     apple: [{ url: `${basePath}/apple-touch-icon.png`, sizes: "180x180", type: "image/png" }],
