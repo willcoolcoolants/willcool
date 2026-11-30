@@ -11,7 +11,7 @@ export default function HeroSection() {
         <div className="md:pr-10">
           <p className="eyebrow mb-6 text-blue-200">Precision starts with the right fluid</p>
           <h1 className="text-5xl font-semibold leading-[1.08] tracking-[-0.045em] sm:text-6xl lg:text-7xl">Quality.<br />Integrity.<br /><span className="text-blue-300">Service.</span></h1>
-          <p className="mt-7 max-w-lg text-lg leading-relaxed text-slate-200">Metal cutting fluids and lubricants for demanding machining and grinding applications. The right solution, your way.</p>
+          <p className="mt-7 max-w-lg text-lg leading-relaxed text-slate-200">Metalworking fluids and lubricants for demanding machining and grinding applications. The right solution, your way.</p>
           <div className="mt-8 flex flex-wrap items-center gap-5"><Link href="/products" className="button-primary">Explore our fluids <ArrowRight size={18} /></Link><Link href="/contact" className="text-sm font-semibold underline underline-offset-4 hover:text-blue-200">Talk to our team</Link></div>
         </div>
         <div className="space-y-4 border-t border-white/20 pt-8 md:border-l md:border-t-0 md:pl-10 md:pt-0">
